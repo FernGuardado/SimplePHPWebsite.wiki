@@ -1,3 +1,5 @@
+This is a simple web page that was created in PHP...
+
 Installations
 
 PHP<br>
